@@ -1,0 +1,10 @@
+ch = input("enter your ch:")
+if ch.isalpha():
+    if ch in "aeiou":
+        print("vowels")
+    else:
+        print("consonant")
+elif ch.isdigit():
+    print("digit")
+else:
+    print("special character")
