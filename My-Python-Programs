@@ -1,0 +1,10 @@
+ch = input("enter your ch:")
+if ch.isdigit():
+    if ch in "1234":
+        print("digits")
+    else:
+        print("not digits")
+elif ch.isalpha():
+    print("alpha")
+else:
+    print("special character")
