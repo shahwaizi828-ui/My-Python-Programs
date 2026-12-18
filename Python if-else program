@@ -1,0 +1,12 @@
+amount = float(input("enter your amount:"))
+discount = 0.0
+
+if amount > 5000:
+    discount = amount*20/100
+elif amount > 3000:
+    discount = amount*10/100
+else:
+    print("no discount")
+final = amount - discount
+print("discount:", discount)
+print("final amount:", final)
